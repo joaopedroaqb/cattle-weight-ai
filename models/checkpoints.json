@@ -1,0 +1,12 @@
+{
+  "cv2": {
+    "path": "models/cv2/cattle_weight_cv2_best.pt",
+    "sha256": "7997a4d2c568eba7960fd12ea8299544cbfb409ee7a655ff6c67bee56e78692e",
+    "bytes": 116349899
+  },
+  "cv2b": {
+    "path": "models/cv2b/cattle_weight_cv2_best.pt",
+    "sha256": "a6dbbc98da5522ce7be17972201a8f514d17ff350c63d34feebf3770d1eb6f7e",
+    "bytes": 116349899
+  }
+}

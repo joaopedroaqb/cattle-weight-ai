@@ -1,0 +1,11 @@
+{
+  "app_name": "Cattle Weight AI • Pilot",
+  "model_a_path": "../models/cv2/cattle_weight_cv2_best.pt",
+  "model_b_path": "../models/cv2b/cattle_weight_cv2_best.pt",
+  "dataset_root": "../data/archive/www.acmeai.tech Dataset - BMGF-LivestockWeight-CV",
+  "split_csv": "../data/animals_with_split.csv",
+  "tta_validation_csv": "../data/cv21_tta_validation_predictions.csv",
+  "cv2b_validation_csv": "../data/best_validation_predictions.csv",
+  "output_dir": ".\\outputs",
+  "device": "auto"
+}
